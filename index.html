@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Manesmith</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>The Manesmith</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#" class="nav-link" data-page="service">Service</a></li>
+                    <li><a href="#" class="nav-link" data-page="about">About</a></li>
+                    <li><a href="#" class="nav-link" data-page="booking">Booking</a></li>
+                    <li><a href="#" class="nav-link" data-page="faq">FAQ</a></li>
+                    <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+                </ul>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-content">
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <section class="hero">
+                <div class="hero-content">
+                    <h2>Beautiful Braids for Every Occasion</h2>
+                    <p>Professional hair braiding services tailored to your unique style</p>
+                    <a href="#" class="btn nav-link" data-page="booking">Book Now</a>
+                </div>
+            </section>
+
+            <section class="testimonials">
+                <h2>CLIENTS TESTIMONIALS</h2>
+                <div class="testimonial-slider">
+                    <div class="testimonial-container">
+                        <div class="testimonial">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"The best braids I have ever had! Lasted for weeks and looked amazing the whole time."</p>
+                            <p class="client">- Tomachi E.</p>
+                        </div>
+                        <div class="testimonial">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"So gentle with my hair and the braids were perfectly even. Will definitely be back!"</p>
+                            <p class="client">- Nikita L.</p>
+                        </div>
+                        <div class="testimonial">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"She is very affordable for students who want to get their hairs done. "</p>
+                            <p class="client">- Toluwani O.</p>
+                        </div>
+                        <div class="testimonial">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"My Fulani french curls turned out better than the picture I showed her!."</p>
+                            <p class="client">- Barbara H.</p>
+                        </div>
+                        <div class="testimonial">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"The knotless braids are a game-changer! No discomfort. My go-to braider from now on!"</p>
+                            <p class="client">-  Ezije N.</p>
+                        </div>
+                          <div class="testimonial">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"Obsessed with my Boho Bob! she is a true artist. Perfect braids, zero headache. 10/10! "</p>
+                            <p class="client">-  Ezije N.</p>
+                        </div>
+                        <div class="testimonial">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"Worth every dollar! The braids are neat, and the parts are clean."</p>
+                            <p class="client">- Vanessa E.</p>
+                        </div>
+                    </div>
+                     <div class="testimonial-dots">
+                    <!-- Dots will be generated by JavaScript -->
+                </div>
+                <div class="testimonial-nav">
+                    <button class="btn testimonial-prev"><i class="fas fa-chevron-left"></i> Prev</button>
+                    <button class="btn testimonial-next">Next <i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Service Page -->
+        <div id="service" class="page">
+            <section class="service-hero">
+                <h1>Our Braiding Prices-list</h1>
+                 <h1>Please click on picture to view the prices</h1>
+            </section>
+        <section class="service-list">
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Silk Press.jpg" alt="Silk Press">
+            <div class="card__content">
+              <h3 class="card__title">Silk Press</h3>
+              <ul class="price-list">
+                <li><span>Hair wash + Silk Press</span><strong>$150</strong></li>
+                <li><span>Silk Press</span><strong>$120</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Ponytails.jpg" alt="Ponytails">
+            <div class="card__content">
+              <h3 class="card__title">Ponytails</h3>
+              <ul class="price-list">
+                <li><span>Ponytails</span><strong>$70</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Wig-Revamps.jpg" alt="Wig Revamps">
+            <div class="card__content">
+              <h3 class="card__title">Wig Revamps</h3>
+              <ul class="price-list">
+                <li><span>All Hair Types</span><strong>$60</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Sew-Ins.jpg" alt="Sew Ins">
+            <div class="card__content">
+              <h3 class="card__title">Sew Ins</h3>
+              <ul class="price-list">
+                <li><span>With Closure</span><strong>$150</strong></li>
+                <li><span>Without Closure(U-part)</span><strong>$120</strong></li>
+              </ul>
+            </div>
+          </div>
+           <div class="card" onclick="toggleCard(this)">
+            <img src="Pre-Parting.jpg" alt="Pre Parting">
+            <div class="card__content">
+              <h3 class="card__title">Pre-Parting</h3>
+              <ul class="price-list">
+                <li><span>Small</span><strong>$60</strong></li>
+                <li><span>Smedium</span><strong>$55</strong></li>
+                <li><span>Medium</span><strong>$50</strong></li>
+                <li><span>Medium-Large</span><strong>$45</strong></li>
+                <li><span>Large</span><strong>$40</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Braids Take-Down.jpg" alt="Braids Take-Down">
+            <div class="card__content">
+              <h3 class="card__title">Braids Take-Down</h3>
+              <ul class="price-list">
+                <li><span>All Hair Types</span><strong>$50</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Invisible-Locs.jpg" alt="Invisible Locs">
+            <div class="card__content">
+              <h3 class="card__title">Invisible Locs</h3>
+              <ul class="price-list">
+                <li><span>Small</span><strong>$160</strong></li>
+                <li><span>Medium</span><strong>$140</strong></li>
+                <li><span>Large</span><strong>$120</strong></li>
+              </ul>
+            </div>
+          </div>
+           <div class="card" onclick="toggleCard(this)">
+            <img src="Soft-Locs.jpg" alt="Soft Locs">
+            <div class="card__content">
+              <h3 class="card__title">Soft Locs</h3>
+              <ul class="price-list">
+                <li><span>Small</span><strong>$290</strong></li>
+                <li><span>Smedium</span><strong>$280</strong></li>
+                <li><span>Medium</span><strong>$275</strong></li>
+                <li><span>Medium-Large</span><strong>$260</strong></li>
+                <li><span>Large</span><strong>$250</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Senegalese-Twists.jpg" alt="Senegalese Twists">
+            <div class="card__content">
+              <h3 class="card__title">Senegalese Twists</h3>
+              <ul class="price-list">
+                <li><span>Small</span><strong>$160</strong></li>
+                <li><span>Medium</span><strong>$150</strong></li>
+                <li><span>Large</span><strong>$140</strong></li>
+              </ul>
+            </div>
+          </div>  
+           <div class="card" onclick="toggleCard(this)">
+            <img src="Small-Kinky-Twists.jpg" alt="Small Kinky Twists">
+            <div class="card__content">
+              <h3 class="card__title">Small Kinky Twists</h3>
+              <ul class="price-list">
+                <li><span>Shoulder Length</span><strong>$240</strong></li>
+                <li><span>Bra Length</span><strong>$250</strong></li>
+                <li><span>Midback</span><strong>$260</strong></li>
+                <li><span>Waist Length</span><strong>$270</strong></li>
+              </ul>
+            </div>
+          </div>  
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Smedium-Kinky-Twists.jpg" alt="Smedium Kinky Twists">
+            <div class="card__content">
+              <h3 class="card__title">Smedium Kinky Twists</h3>
+              <ul class="price-list">
+                <li><span>Shoulder Length</span><strong>$250</strong></li>
+                <li><span>Bra Length</span><strong>$260</strong></li>
+                <li><span>Midback</span><strong>$270</strong></li>
+                <li><span>Waist Length</span><strong>$280</strong></li>
+              </ul>
+            </div>
+          </div>  
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Kinky-Twists.jpg" alt="Medium Kinky Twists">
+            <div class="card__content">
+              <h3 class="card__title">Medium Kinky Twists</h3>
+              <ul class="price-list">
+                <li><span>Shoulder Length</span><strong>$260</strong></li>
+                <li><span>Bra Length</span><strong>$270</strong></li>
+                <li><span>Midback</span><strong>$280</strong></li>
+                <li><span>Waist Length</span><strong>$285</strong></li>
+              </ul>
+            </div>
+          </div>  
+           <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Large-Kinky-Twists.jpg" alt="Medium-Large Kinky Twists">
+            <div class="card__content">
+              <h3 class="card__title">Medium-Large Kinky Twists</h3>
+              <ul class="price-list">
+                <li><span>Shoulder Length</span><strong>$265</strong></li>
+                <li><span>Bra Length</span><strong>$275</strong></li>
+                <li><span>Midback</span><strong>$285</strong></li>
+                <li><span>Waist Length</span><strong>$295</strong></li>
+              </ul>
+            </div>
+          </div>  
+           <div class="card" onclick="toggleCard(this)">
+            <img src="Cornrows-No extensions.jpg" alt="Cornrows No Extensions">
+            <div class="card__content">
+              <h3 class="card__title">Cornrows No Extensions</h3>
+              <ul class="price-list">
+                <li><span>Small</span><strong>$50</strong></li>
+                <li><span>Medium</span><strong>$40</strong></li>
+                <li><span>Large</span><strong>$30</strong></li>
+              </ul>
+            </div>
+          </div>
+         <div class="card" onclick="toggleCard(this)">
+            <img src="stitch-braids.jpg" alt="Stitch Braids">
+            <div class="card__content">
+              <h3 class="card__title">Stitch Braids</h3>
+              <ul class="price-list">
+                <li><span>Small</span><strong>$150</strong></li>
+                <li><span>Medium</span><strong>$130</strong></li>
+                <li><span>Large</span><strong>$110</strong></li>
+              </ul>
+            </div>
+          </div>
+        <div class="card" onclick="toggleCard(this)">
+            <img src="Men-braids.jpg" alt="Men Braids">
+            <div class="card__content">
+              <h3 class="card__title">Men Braids</h3>
+              <ul class="price-list">
+                <li><span>Fade</span><strong>$70</strong></li>
+                <li><span>Taper</span><strong>$80</strong></li>
+                <li><span>Full</span><strong>$100</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Kids-braids.jpg" alt="Kids Braids">
+            <div class="card__content">
+              <h3 class="card__title">Kids Braids</h3>
+              <ul class="price-list">
+                <li><span>Ponytail Braids</span><strong>$100</strong></li>
+                <li><span>Beaded Pig Tails</span><strong>$120</strong></li>
+                <li><span>Normal Box Braids</span><strong>$130</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Jail-braids.jpg" alt="Jail Braids">
+            <div class="card__content">
+              <h3 class="card__title">Jail Braids</h3>
+              <ul class="price-list">
+                <li><span>Small</span><strong>$150</strong></li>
+                <li><span>Medium</span><strong>$130</strong></li>
+                <li><span>Large</span><strong>$110</strong></li>
+              </ul>
+            </div>
+          </div>
+           <div class="card" onclick="toggleCard(this)">
+            <img src="Faux/Butterfly-braids.jpg" alt="Faux/Butterfly Braids">
+            <div class="card__content">
+              <h3 class="card__title">Faux/Butterfly Braids</h3>
+              <ul class="price-list">
+                <li><span>Small</span><strong>$200</strong></li>
+                <li><span>Medium</span><strong>$180</strong></li>
+                <li><span>Large</span><strong>$150</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Lemonade-Braids.jpg" alt="Lemonade Braids">
+            <div class="card__content">
+              <h3 class="card__title">Lemonade Braids</h3>
+              <ul class="price-list">
+                <li><span>Small</span><strong>$160</strong></li>
+                <li><span>Medium</span><strong>$150</strong></li>
+                <li><span>Large</span><strong>$140</strong></li>
+              </ul>
+            </div>
+          </div>
+           <div class="card" onclick="toggleCard(this)">
+            <img src="Pick and Drop-Braids.jpg" alt="Pick and Drop Braids">
+            <div class="card__content">
+              <h3 class="card__title">Pick and Drop Braids</h3>
+              <ul class="price-list">
+                <li><span>Small Parts</span><strong>$150</strong></li>
+                <li><span>Medium Parts</span><strong>$130</strong></li>
+                <li><span>Large Parts</span><strong>$110</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Small-Tribal-Braids.jpg" alt="Small Tribal Braids">
+            <div class="card__content">
+              <h3 class="card__title">Small Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Shoulder Length</span><strong>$230</strong></li>
+                <li><span>Bra Length</span><strong>$240</strong></li>
+                <li><span>Midback</span><strong>$250</strong></li>
+                <li><span>Waist Length</span><strong>$260</strong></li>
+                <li><span>Butt Length</span><strong>$275</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Smedium-Tribal-Braids.jpg" alt="Smedium Tribal Braids">
+            <div class="card__content">
+              <h3 class="card__title">Smedium Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Shoulder Length</span><strong>$235</strong></li>
+                <li><span>Bra Length</span><strong>$245</strong></li>
+                <li><span>Midback</span><strong>$255</strong></li>
+                <li><span>Waist Length</span><strong>$265</strong></li>
+                <li><span>Butt Length</span><strong>$280</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Tribal-Braids.jpg" alt="Medium Tribal Braids">
+            <div class="card__content">
+              <h3 class="card__title">Medium Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Shoulder Length</span><strong>$245</strong></li>
+                <li><span>Bra Length</span><strong>$255</strong></li>
+                <li><span>Midback</span><strong>$265</strong></li>
+                <li><span>Waist Length</span><strong>$275</strong></li>
+                <li><span>Butt Length</span><strong>$285</strong></li>
+              </ul>
+            </div>
+          </div><div class="card" onclick="toggleCard(this)">
+            <img src="Large-Tribal-Braids.jpg" alt="Large Tribal Braids">
+            <div class="card__content">
+              <h3 class="card__title">Large Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Shoulder Length</span><strong>$210</strong></li>
+                <li><span>Bra Length</span><strong>$215</strong></li>
+                <li><span>Midback</span><strong>$220</strong></li>
+                <li><span>Waist Length</span><strong>$225</strong></li>
+                <li><span>Butt Length</span><strong>$235</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Small-Knotless-Braids.jpg" alt="Small Knotless Braids">
+            <div class="card__content">
+              <h3 class="card__title">Small Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$2500</strong></li>
+                <li><span>Midback</span><strong>$280</strong></li>
+                <li><span>Waist</span><strong>$300</strong></li>
+                <li><span>Butt</span><strong>$330</strong></li>
+                <li><span>Hip</span><strong>$340</strong></li>
+                <li><span>Thigh</span><strong>$360</strong></li>
+              </ul>
+            </div>
+            <div class="card" onclick="toggleCard(this)">
+            <img src="Smedium-Knotless-Braids.jpg" alt="Smedium Knotless Braids">
+            <div class="card__content">
+              <h3 class="card__title">Smedium Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$230</strong></li>
+                <li><span>Midback</span><strong>$260</strong></li>
+                <li><span>Waist</span><strong>$280</strong></li>
+                <li><span>Butt</span><strong>$310</strong></li>
+                <li><span>Hip</span><strong>$330</strong></li>
+                <li><span>Thigh</span><strong>$360</strong></li>
+              </ul>
+            </div>
+          </div>
+          </div>
+           <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Knotless-Braids.jpg" alt="Medium Knotless Braids">
+            <div class="card__content">
+              <h3 class="card__title">Medium Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$220</strong></li>
+                <li><span>Midback</span><strong>$240</strong></li>
+                <li><span>Waist</span><strong>$260</strong></li>
+                <li><span>Butt</span><strong>$280</strong></li>
+                <li><span>Hip</span><strong>$300</strong></li>
+                <li><span>Thigh</span><strong>$330</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Large-Knotless-Braids.jpg" alt="Medium Large Knotless Braids">
+            <div class="card__content">
+              <h3 class="card__title">Medium-Large Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$210</strong></li>
+                <li><span>Midback</span><strong>$220</strong></li>
+                <li><span>Waist</span><strong>$240</strong></li>
+                <li><span>Butt</span><strong>$260</strong></li>
+                <li><span>Hip</span><strong>$280</strong></li>
+                <li><span>Thigh</span><strong>$310</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Large-Knotless-Braids.jpg" alt="Large Knotless Braids">
+            <div class="card__content">
+              <h3 class="card__title">Large Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$180</strong></li>
+                <li><span>Midback</span><strong>$200</strong></li>
+                <li><span>Waist</span><strong>$230</strong></li>
+                <li><span>Butt</span><strong>$250</strong></li>
+                <li><span>Hip</span><strong>$270</strong></li>
+                <li><span>Thigh</span><strong>$295</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Small-Bohemian-Knotless-Braids.jpg" alt="Small Bohemian Knotless Braids">
+            <div class="card__content">
+              <h3 class="card__title">Small Bohemian Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$260</strong></li>
+                <li><span>Midback</span><strong>$270</strong></li>
+                <li><span>Waist</span><strong>$280</strong></li>
+                <li><span>Butt</span><strong>$290</strong></li>
+                <li><span>Hip</span><strong>$300</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Smedium-Bohemian-Knotless-Braids.jpg" alt="Smedium Bohemian Knotless Braids">
+            <div class="card__content">
+              <h3 class="card__title">Smedium Bohemian Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$250</strong></li>
+                <li><span>Midback</span><strong>$260</strong></li>
+                <li><span>Waist</span><strong>$270</strong></li>
+                <li><span>Butt</span><strong>$280</strong></li>
+                <li><span>Hip</span><strong>$295</strong></li>
+              </ul>
+            </div>
+          </div>
+           <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Large-Bohemian-Knotless-Braids.jpg" alt="Medium-Large Bohemian Knotless Braids">
+            <div class="card__content">
+              <h3 class="card__title">Medium-Large Bohemian Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$210</strong></li>
+                <li><span>Midback</span><strong>$230</strong></li>
+                <li><span>Waist</span><strong>$245</strong></li>
+                <li><span>Butt</span><strong>$260</strong></li>
+                <li><span>Hip</span><strong>$275</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Large-Bohemian-Knotless-Braids.jpg" alt="Large Bohemian Knotless Braids">
+            <div class="card__content">
+              <h3 class="card__title">Large Bohemian Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$180</strong></li>
+                <li><span>Midback</span><strong>$200</strong></li>
+                <li><span>Waist</span><strong>$225</strong></li>
+                <li><span>Butt</span><strong>$240</strong></li>
+                <li><span>Hip</span><strong>$260</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Small-Gypsy-Braids.jpg" alt="Small Gypsy Braids">
+            <div class="card__content">
+              <h3 class="card__title">Small Gypsy Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$270</strong></li>
+                <li><span>Midback</span><strong>$280</strong></li>
+                <li><span>Waist</span><strong>$290</strong></li>
+                <li><span>Butt</span><strong>$300</strong></li>
+                <li><span>Hip</span><strong>$310</strong></li>
+                <li><span>Thigh</span><strong>$320</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Smedium-Gypsy-Braids.jpg" alt="Smedium Gypsy Braids">
+            <div class="card__content">
+              <h3 class="card__title">Smedium Gypsy Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$260</strong></li>
+                <li><span>Midback</span><strong>$270</strong></li>
+                <li><span>Waist</span><strong>$280</strong></li>
+                <li><span>Butt</span><strong>$290</strong></li>
+                <li><span>Hip</span><strong>$300</strong></li>
+                <li><span>Thigh</span><strong>$310</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Gypsy-Braids.jpg" alt="Medium Gypsy Braids">
+            <div class="card__content">
+              <h3 class="card__title">Medium Gypsy Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$250</strong></li>
+                <li><span>Midback</span><strong>$260</strong></li>
+                <li><span>Waist</span><strong>$270</strong></li>
+                <li><span>Butt</span><strong>$280</strong></li>
+                <li><span>Hip</span><strong>$290</strong></li>
+                <li><span>Thigh</span><strong>$300</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Large-Gypsy-Braids.jpg" alt="Medium-Large Gypsy Braids">
+            <div class="card__content">
+              <h3 class="card__title">Medium-Large Gypsy Braids</h3>
+              <ul class="price-list">
+                <li><span>Bra Length</span><strong>$230</strong></li>
+                <li><span>Midback</span><strong>$245</strong></li>
+                <li><span>Waist</span><strong>$260</strong></li>
+                <li><span>Butt</span><strong>$270</strong></li>
+                <li><span>Hip</span><strong>$280</strong></li>
+                <li><span>Thigh</span><strong>$295</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Large-Gypsy-Braids.jpg" alt="Large Gypsy Braids">
+            <div class="card__content">
+            <h3 class="card__title">Large Gypsy Braids</h3>
+            <ul class="price-list">
+                <li><span>Bra Length</span><strong>$190</strong></li>
+                <li><span>Midback</span><strong>$210</strong></li>
+                <li><span>Waist</span><strong>$230</strong></li>
+                <li><span>Butt</span><strong>$250</strong></li>
+                <li><span>Hip</span><strong>$270</strong></li>
+                <li><span>Thigh</span><strong>$290</strong></li>
+             </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Small-Gyspy Bob-Braids.jpg" alt="Small Gypsy Bob Braids">
+            <div class="card__content">
+              <h3 class="card__title">Small Gypsy Bob Braids</h3>
+              <ul class="price-list">
+                <li><span>Neck Length</span><strong>$250</strong></li>
+                <li><span>Shoulder Length</span><strong>$275</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Smedium-Gyspy Bob-Braids.jpg" alt="Smedium Gypsy Bob Braids">
+            <div class="card__content">
+              <h3 class="card__title">Smedium Gypsy Bob Braids</h3>
+              <ul class="price-list">
+                <li><span>Neck Length</span><strong>$255</strong></li>
+                <li><span>Shoulder Length</span><strong>$265</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Gyspy Bob-Braids.jpg" alt="Medium Gypsy Bob Braids">
+            <div class="card__content">
+              <h3 class="card__title">Medium Gypsy Bob Braids</h3>
+              <ul class="price-list">
+                <li><span>Neck Length</span><strong>$260</strong></li>
+                <li><span>Shoulder Length</span><strong>$275</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Large-Gyspy Bob-Braids.jpg" alt="Medium-Large Gypsy Bob Braids">
+            <div class="card__content">
+              <h3 class="card__title">Medium-Large Gypsy Bob Braids</h3>
+              <ul class="price-list">
+                <li><span>Neck Length</span><strong>$235</strong></li>
+                <li><span>Shoulder Length</span><strong>$245</strong></li>
+              </ul>
+            </div>
+          </div>
+           <div class="card" onclick="toggleCard(this)">
+            <img src="Small-Bohemian Bob-Knotless-Braids.jpg" alt="Small Bohemian Bob Knotless Braids">
+            <div class="card__content">
+              <h3 class="card__title">Small Bohemian Bob Knotless Braids</h3>
+              <ul class="price-list">
+                <li><span>Neck Length</span><strong>$230</strong></li>
+                <li><span>Shoulder Length</span><strong>$250</strong></li>
+            </div>
+          </div>
+           <div class="card" onclick="toggleCard(this)">
+            <img src="Smedium-Boho Bob-Braids.jpg" alt="Smedium Boho Bob Braids">
+            <div class="card__content">
+              <h3 class="card__title">Smedium Boho Bob Braids</h3>
+              <ul class="price-list">
+                <li><span>Neck Length</span><strong>$220</strong></li>
+                <li><span>Shoulder Length</span><strong>$240</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Boho Bob-Braids.jpg" alt="Medium Boho Bob Braids">
+            <div class="card__content">
+              <h3 class="card__title">Medium Boho Bob Braids</h3>
+              <ul class="price-list">
+                <li><span>Neck Length</span><strong>$210</strong></li>
+                <li><span>Shoulder Length</span><strong>$220</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card" onclick="toggleCard(this)">
+            <img src="Medium-Large-Boho Bob-Braids.jpg" alt="Medium-Large Boho Bob Braids">
+            <div class="card__content">
+              <h3 class="card__title">Medium-Large Boho Bob Braids</h3>
+              <ul class="price-list">
+                <li><span>Neck Length</span><strong>$200</strong></li>
+                <li><span>Shoulder Length</span><strong>$210</strong></li>
+              </ul>
+            </div>
+          </div>        
+        </div>
+        </section>
+
+
+        
+
+        <!-- About Us Page -->
+  <div id="about" class="page">
+  <!-- Hero Section -->
+  <section class="about-hero">
+    <div class="hero-overlay">
+      <h1>About The Manesmith</h1>
+      <p>Crafting confidence, one braid at a time</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="about-content">
+    <div class="team-member">
+      <img src="pictures/Juanitaabout.jpeg" alt="Juanita Mensah">
+      <h2>Juanita Mensah</h2>
+      <p class="role">Founder & Master Braider</p>
+    </div>
+
+    <div class="about-text">
+      <h2>Meet Juanita Mensah</h2>
+      <p>
+        The Manesmith was founded in 2024 by master braider Juanita. It began as a passion for creating
+        beautiful, protective styles and has grown into a thriving business serving clients throughout the region.
+      </p>
+
+      <h2>My Approach</h2>
+      <p>
+        Hair braiding is more than a service—it’s an art form. My work blends technical skill with creative
+        vision, combining modern trends and timeless techniques to bring out every client’s natural beauty.
+      </p>
+
+      <h2>Why Choose The Manesmith</h2>
+      <ul>
+        <li>High-quality, gentle braiding techniques</li>
+        <li>Premium hair extensions available</li>
+        <li>Sanitized tools for every client</li>
+        <li>Comfortable, welcoming environment</li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+        <!-- Booking Page -->
+        <div id="booking" class="page">
+            <section class="booking-hero">
+                <h1>Book Your Appointment</h1>
+            </section>
+
+            <section class="booking-form">
+                <form id="appointmentForm">
+                    <div class="form-group">
+                        <label for="service">Select Service:</label>
+                        <select id="service" name="service" required>
+                            <option value="">-- Choose a Service --</option>
+                            <option value="Pre-parting">Pre-parting</option>
+                            <option value="Boho braids">Boho braids</option>
+                            <option value="Knotless Braids">Knotless Braids</option>
+                            <option value="Crochet">Crochet</option>
+                            <option value="Custom Made Wigs">Custom Made Wigs</option>
+                            <option value="Men's Braids">Men's Braids</option>
+                            <option value="Stitch Braids">Stitch Braids</option>
+                            <option value="Slik Press">Slik Press</option>
+                            <option value="Wig Revamps">Wig Revamps</option>
+                            <option value="Ponytails">Ponytails</option>
+                            <option value="Sew-Ins">Sew-Ins</option>
+                            <option value="Faux Locs">Faux Locs</option>
+                            <option value="Soft Loc">Soft Locs</option>
+                            <option value="Tree Braids">Tree Braids</option>
+                            <option value="Braids Takedown">Braids Takedown</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Appointment Date:</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Special Requests or Notes:</label>
+                        <textarea id="notes" name="notes" rows="4"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Book Appointment</button>
+                </form>
+
+                <div class="booking-info">
+                    <h3>Booking Information</h3>
+                    <p><strong>Hours:</strong> Tuesday-Saturday, 9am-6pm</p>
+                    <p><strong>Location:</strong> Mobile Braider based in Atlanta</p>
+                    <p><strong>Deposite Policy:</strong> $40 is required to book your appointment. NON REFUNDABLE</p>
+                    <p><strong>Cancellation Policy:</strong> 24-hour notice required. A 30-minute grace period is given if late but after that I will charge a fee of $20. </p>
+                    
+                    <h3>What to Bring</h3>
+                    <ul>
+                        <li>Your preferred hair extensions (or purchase mine)</li>
+                        <li>Any reference photos of styles you like</li>
+                        <li>Come with clean, blow dry hair</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- FAQ Page -->
+        <div id="faq" class="page">
+            <section class="faq-hero">
+                <h1>Frequently Asked Questions</h1>
+            </section>
+
+            <section class="faq-content">
+                <div class="faq-item">
+                    <button class="faq-question">How long do your braids typically last?</button>
+                    <div class="faq-answer">
+                        <p>Most braid last 4-8 weeks depending on the style, your hair type, and how well you maintain them.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">How should I prepare my hair for braiding?</button>
+                    <div class="faq-answer">
+                        <p>Please arrive with clean, dry, and detangled hair. Wash your hair the night before your appointment.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">Do you provide hair extensions?</button>
+                    <div class="faq-answer">
+                        <p>Braiding hair is provided and included in the price list. Please specify the color you want when booking. But for any boho-style braids, human hair curls are NOT provided. Clients must bring their own human hair.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">How long does a braiding appointment take?</button>
+                    <div class="faq-answer">
+                        <p>Appointment times vary by style and hair length/thickness. Simple cornrows may take 1-2 hours, while full box braids can take 4-6 hours. We'll provide a time estimate when you book based on the style you choose.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">Can I wash my braids?</button>
+                    <div class="faq-answer">
+                        <p>Yes, but we recommend waiting at least a month after installation. Use a shampoo and focus on your scalp, then let the braids air dry completely.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">What's your cancellation policy?</button>
+                    <div class="faq-answer">
+                        <p>We require at least a 24-48hour notice of cancellation or reschedule. Please arrive on time for your appointment. A 30-minute grace period is given but after that, a late fee of $20 will apply. 
+                           Same-day cancellations or no-shows may forfeit the deposit, but if the stylist cancels, the deposit will be refunded or transferred to a new appointment.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">Do you braid children's hair?</button>
+                    <div class="faq-answer">
+                        <p>Yes! I have experience working with children of all ages. For younger children, we recommend shorter sessions and simpler styles. Please let us know the age of the child when booking.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="more-questions">
+                <h2>Still have questions?</h2>
+                <p>Contact us directly and we'll be happy to help!</p>
+                <a href="#" class="btn nav-link" data-page="contact">Contact Us</a>
+            </section>
+        </div>
+
+        <!-- Contact Page -->
+       <div id="contact" class="page">
+          <section class="contact-hero">
+               <h1>Contact Elegant Braids</h1>
+          </section>
+          <section class="contact-content">
+            <div class="contact-form">
+             <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="00f911f9-ab4f-4202-acbf-b076bbc9038a">
+                <h2>Send Us a Message</h2>
+                        <div class="form-group">
+                            <label for="contact-name">Name:</label>
+                            <input type="text" id="contact-name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-email">Email:</label>
+                            <input type="email" id="contact-email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-phone">Phone (optional):</label>
+                            <input type="tel" id="contact-phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-subject">Subject:</label>
+                            <select id="contact-subject" name="subject">
+                                <option value="general">General Inquiry</option>
+                                <option value="booking">Booking Question</option>
+                                <option value="product">Product Question</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-message">Message:</label>
+                            <textarea id="contact-message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <h2>Visit Us</h2>
+                    <div class="info-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> Address</h3>
+                        <p>Atlanta, Georgia</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-phone"></i> Phone</h3>
+                        <p>(404) 716-2267</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-envelope"></i> Email</h3>
+                        <p>theonlymansmith@gmail.com</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-clock"></i> Hours</h3>
+                        <p>Tuesday - Saturday: 9am - 6pm<br>
+                        Sunday - Monday: Closed</p>
+                    </div>
+                    
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#" class="nav-link" data-page="home">Home</a></li>
+                     <li><a href="#" class="nav-link" data-page="service">Service</a></li>
+                    <li><a href="#" class="nav-link" data-page="about">About</a></li>
+                    <li><a href="#" class="nav-link" data-page="booking">Booking</a></li>
+                    <li><a href="#" class="nav-link" data-page="faq">FAQ</a></li>
+                    <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Atlanta, Georgia</p>
+                <p><i class="fas fa-phone"></i> (404) 716-2267</p>
+                <p><i class="fas fa-envelope"></i> theonlymansmith@gmail.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/the.manesmith/"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61553405492510"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.tiktok.com/@the.manesmith"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 The Manesmith. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+       // Wait for DOM to be fully loaded
+document.addEventListener('DOMContentLoaded', function() {
+    // Mobile menu toggle
+    const mobileMenu = document.querySelector('.mobile-menu');
+    const navUl = document.querySelector('nav ul');
+    
+    if (mobileMenu && navUl) {
+        mobileMenu.addEventListener('click', function() {
+            navUl.classList.toggle('active');
+        });
+    }
+
+    // Navigation between pages
+    const navLinks = document.querySelectorAll('.nav-link');
+    const pages = document.querySelectorAll('.page');
+    
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const pageId = this.getAttribute('data-page');
+            
+            // Update active nav link
+            navLinks.forEach(navLink => navLink.classList.remove('active'));
+            this.classList.add('active');
+            
+            // Show selected page
+            pages.forEach(page => page.classList.remove('active'));
+            const targetPage = document.getElementById(pageId);
+            
+            if (targetPage) {
+                targetPage.classList.add('active');
+                
+                // Close mobile menu if open
+                if (navUl) {
+                    navUl.classList.remove('active');
+                }
+                
+                // Scroll to top
+                window.scrollTo(0, 0);
+            } else {
+                console.error(`Page with id '${pageId}' not found`);
+            }
+        });
+    });
+
+    // Initialize first page on load
+    const activeLink = document.querySelector('.nav-link.active');
+    if (activeLink) {
+        const initialPageId = activeLink.getAttribute('data-page');
+        const initialPage = document.getElementById(initialPageId);
+        if (initialPage) {
+            initialPage.classList.add('active');
+        }
+    }
+});
+
+// Service category filtering
+  function toggleCard(card) {
+    document.querySelectorAll('.card').forEach(c => {
+      if (c !== card) c.classList.remove('active');
+    });
+    card.classList.toggle('active');
+  }
+
+// Booking form submission
+  document.getElementById("appointmentForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    // Optional: basic validation check
+    if (!this.checkValidity()) {
+      alert("Please fill out all required fields.");
+      return;
+    }
+
+    // Save booking info (optional, for later use)
+    localStorage.setItem("bookingData", JSON.stringify({
+      service: service.value,
+      date: date.value,
+      name: name.value,
+      email: email.value,
+      phone: phone.value,
+      notes: notes.value
+    }));
+
+    // Redirect to payment page
+    window.location.href = "payment.html";
+  });
+
+// FAQ accordion functionality
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const isOpen = answer.style.display === 'block';
+                
+                // Close all answers first
+                document.querySelectorAll('.faq-answer').forEach(ans => {
+                    ans.style.display = 'none';
+                    ans.previousElementSibling.classList.remove('active');
+                });
+                
+                // Open clicked one if it wasn't already open
+                if (!isOpen) {
+                    answer.style.display = 'block';
+                    question.classList.add('active');
+                }
+            });
+        });
+
+        // Form submissions
+        const form = document.getElementById('form');
+const submitBtn = form.querySelector('button[type="submit"]');
+
+form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const formData = new FormData(form);
+    formData.append("access_key", "00f911f9-ab4f-4202-acbf-b076bbc9038a");
+
+    const originalText = submitBtn.textContent;
+
+    submitBtn.textContent = "Sending...";
+    submitBtn.disabled = true;
+
+    try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            body: formData
+        });
+
+        const data = await response.json();
+
+        if (response.ok) {
+            alert("Success! Your message has been sent.");
+            form.reset();
+        } else {
+            alert("Error: " + data.message);
+        }
+
+    } catch (error) {
+        alert("Something went wrong. Please try again.");
+    } finally {
+        submitBtn.textContent = originalText;
+        submitBtn.disabled = false;
+    }
+});
+
+        // Testimonial slider functionality
+        const testimonialContainer = document.querySelector('.testimonial-container');
+        const testimonials = document.querySelectorAll('.testimonial');
+        const dotsContainer = document.querySelector('.testimonial-dots');
+        const prevButton = document.querySelector('.testimonial-prev');
+        const nextButton = document.querySelector('.testimonial-next');
+        
+        let currentIndex = 0;
+        const testimonialsPerView = 1; // Always show one testimonial at a time
+        
+        // Create dots for each testimonial
+        testimonials.forEach((_, i) => {
+            const dot = document.createElement('div');
+            dot.classList.add('dot');
+            if (i === 0) dot.classList.add('active');
+            dot.addEventListener('click', () => {
+                goToTestimonial(i);
+            });
+            dotsContainer.appendChild(dot);
+        });
+        
+        const dots = document.querySelectorAll('.dot');
+        
+        // Function to update testimonial display
+        function updateTestimonialView() {
+            // Calculate the translate value based on current index
+            const translateValue = -currentIndex * 100;
+            testimonialContainer.style.transform = `translateX(${translateValue}%)`;
+            
+            // Update active dot
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentIndex);
+            });
+        }
+        
+        // Function to navigate to specific testimonial
+        function goToTestimonial(index) {
+            // Ensure index is within bounds
+            currentIndex = Math.max(0, Math.min(index, testimonials.length - 1));
+            updateTestimonialView();
+        }
+        
+        // Next and previous buttons
+        nextButton.addEventListener('click', () => {
+            if (currentIndex < testimonials.length - 1) {
+                currentIndex++;
+                updateTestimonialView();
+            } else {
+                // Loop back to the first testimonial
+                currentIndex = 0;
+                updateTestimonialView();
+            }
+        });
+        
+        prevButton.addEventListener('click', () => {
+            if (currentIndex > 0) {
+                currentIndex--;
+                updateTestimonialView();
+            } else {
+                // Loop to the last testimonial
+                currentIndex = testimonials.length - 1;
+                updateTestimonialView();
+            }
+        });
+        
+        // Auto-advance testimonials
+        setInterval(() => {
+            if (currentIndex < testimonials.length - 1) {
+                currentIndex++;
+            } else {
+                currentIndex = 0;
+            }
+            updateTestimonialView();
+        }, 5000);
+        
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            // Reset to first testimonial on view change
+            currentIndex = 0;
+            updateTestimonialView();
+        });
+        
+        // Initialize the testimonial view
+        updateTestimonialView();
+        
+        // Add keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') {
+                prevButton.click();
+            } else if (e.key === 'ArrowRight') {
+                nextButton.click();
+            }
+        });
+    </script>
+</body>
+</html>
