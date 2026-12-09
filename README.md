@@ -1,6 +1,6 @@
 # The Manesmith
 
-Website for **The Manesmith: Luxury Protective Hairstyling** (Atlanta).
+Website for **The Manesmith: Luxury Protective Hairstyling** (801 North Central Ave, Hapeville, GA).
 
 ## Files
 - `index.html`: page structure and copy
