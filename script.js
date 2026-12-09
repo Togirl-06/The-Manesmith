@@ -103,6 +103,7 @@ const ALL = [...MENU, ...EXTRAS];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const money = (n, from) => `$${n}${from ? '+' : ''}`;
+const DEPOSIT = 30; // non-refundable deposit, taken off the total
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------------- Nav ---------------- */
@@ -261,8 +262,12 @@ function updateEstimate() {
     total += +cb.dataset.price;
     if (cb.dataset.from === '1') from = true;
   });
+  const deposit = Math.min(DEPOSIT, total);
+  const balance = total - deposit;
   estimateEl.textContent = money(total, from);
-  fEstimate.value = `${money(total, from)} (${cat.name}${fSize.value ? ', ' + fSize.value : ''}, ${fOpt.value})`;
+  $('#depositAmt').textContent = money(deposit);
+  $('#balanceAmt').textContent = money(balance, from);
+  fEstimate.value = `${money(total, from)} (${cat.name}${fSize.value ? ', ' + fSize.value : ''}, ${fOpt.value}); deposit ${money(deposit)}, due at appointment ${money(balance, from)}`;
   estimateEl.classList.remove('bump');
   void estimateEl.offsetWidth;
   estimateEl.classList.add('bump');
