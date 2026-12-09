@@ -22,7 +22,6 @@ const MENU = [
   },
   {
     id: 'boho', name: 'Boho Braids', type: 'grid', cols: LENGTHS_5,
-    note: 'Human curly hair for boho styles is purchased by the client.',
     rows: [
       ['Jumbo',        [160, 170, 180, 190, 200]],
       ['Large',        [180, 190, 200, 210, 220]],
@@ -34,7 +33,6 @@ const MENU = [
   },
   {
     id: 'gypsy', name: 'Gypsy Braids', type: 'grid', cols: LENGTHS_5,
-    note: 'Human curly hair for gypsy styles is purchased by the client.',
     rows: [
       ['Jumbo',        [170, 180, 190, 200, 210]],
       ['Large',        [190, 200, 210, 220, 230]],
@@ -48,7 +46,7 @@ const MENU = [
     id: 'tribal', name: 'Tribal Braids', type: 'grid', cols: LENGTHS_4,
     rows: [
       ['Medium',       [210, 220, 230, 240]],
-      ['Small/Medium', [240, 260, 270, 285]],
+      ['Small/Medium', [240, 260, 270, 280]],
       ['Small',        [290, 310, 330, 350]],
     ],
   },
@@ -63,9 +61,9 @@ const MENU = [
   { id: 'jayda', name: 'Jayda Wayda Braids', type: 'list', label: 'Length',
     items: [['Shoulder', 140], ['Mid-Back', 160], ['Waist', 180], ['Hip', 200], ['Thigh', 220]] },
   { id: 'cornrows', name: 'Cornrows', type: 'list', label: 'Option',
-    items: [['2 Cornrows', 40], ['4 Cornrows', 55], ['6 Cornrows', 70], ['8 Cornrows', 85], ['10+ Cornrows', 100], ['Freestyle', 110, true]] },
+    items: [['2 Cornrows', 40], ['4 Cornrows', 55], ['6 Cornrows', 70], ['8 Cornrows', 85], ['10+ Cornrows', 100], ['Freestyle', 110, 'start']] },
   { id: 'stitch', name: 'Stitch Braids', type: 'list', label: 'Option',
-    items: [['2 Stitch Braids', 45], ['4 Stitch Braids', 65], ['6 Stitch Braids', 80], ['8 Stitch Braids', 95], ['10 Stitch Braids', 115], ['Freestyle', 125, true]] },
+    items: [['2 Stitch Braids', 45], ['4 Stitch Braids', 65], ['6 Stitch Braids', 80], ['8 Stitch Braids', 95], ['10 Stitch Braids', 115], ['Freestyle', 125, 'start']] },
   { id: 'mens', name: "Men's Braids", type: 'list', label: 'Option',
     items: [['Straight Backs', 45], ['Stitch Braids', 60], ['Freestyle', 75], ['Two-Strand Twists', 85]] },
 ];
@@ -74,9 +72,9 @@ const MENU = [
 const EXTRAS = [
   { id: 'takedown', name: 'Braids Take Down', icon: 'fa-scissors', type: 'list', label: 'Length',
     note: 'Price varies by length and thickness.',
-    items: [['Short Styles', 45], ['Shoulder Length', 55], ['Mid-Back', 65], ['Waist & Longer', 80, true]] },
-  { id: 'prep', name: 'Hair Prep', icon: 'fa-wind', type: 'list', label: 'Option',
-    note: 'Hair must be clean and blow dried for all braiding appointments.',
+    items: [['Short Styles', 40], ['Shoulder Length', 55], ['Mid-Back', 65], ['Waist & Longer', 80, true]] },
+  { id: 'prep', name: 'Preparing (Hair Prep)', icon: 'fa-wind', type: 'list', label: 'Option',
+    note: '*Hair must be clean and blow dried for all braiding appointments.',
     items: [['Wash, Blow Dry & Detangle', 30], ['Detangling Only', 20], ['Blow Dry Only', 20]] },
   { id: 'wig', name: 'Wig Revamps', icon: 'fa-wand-magic-sparkles', type: 'list', label: 'Option',
     items: [['Wash & Style', 50], ['Deep Clean & Restyle', 70], ['Full Revamp', 90, true, 'Wash, deep condition, style & minor repairs']] },
@@ -146,8 +144,9 @@ MENU.forEach((cat, i) => {
 });
 
 function priceBtn(cat, size, opt, price, from) {
+  const shown = from === 'start' ? `<small>Starting at</small> $${price}` : money(price, from);
   return `<button class="price" data-style="${cat.id}" data-size="${size ?? ''}" data-opt="${opt}"
-    aria-label="Book ${cat.name}${size ? ', ' + size : ''}, ${opt}: ${money(price, from)}">${money(price, from)}</button>`;
+    aria-label="Book ${cat.name}${size ? ', ' + size : ''}, ${opt}: ${from === 'start' ? 'starting at $' + price : money(price, from)}">${shown}</button>`;
 }
 
 function renderCategory(cat) {
@@ -242,7 +241,7 @@ function fillStyleFields() {
     fSizeWrap.hidden = true;
     fSize.innerHTML = '';
     fOptLabel.textContent = cat.label || 'Option';
-    fOpt.innerHTML = cat.items.map(([l, p, from]) => `<option value="${l}">${l} · ${money(p, from)}</option>`).join('');
+    fOpt.innerHTML = cat.items.map(([l, p, from]) => `<option value="${l}">${l} · ${from === 'start' ? 'from $' + p : money(p, from)}</option>`).join('');
   }
 }
 
