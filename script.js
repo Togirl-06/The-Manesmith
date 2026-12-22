@@ -274,11 +274,11 @@ function updateEstimate() {
     if (cb.dataset.from === '1') from = true;
   });
   const deposit = DEPOSIT;
-  const balance = total + deposit; // due at checkout = estimated total + deposit
+  // Only the deposit is paid online at checkout; the service price is paid in person
   estimateEl.textContent = money(total, from);
   $('#depositAmt').textContent = money(deposit);
-  $('#balanceAmt').textContent = money(balance, from);
-  fEstimate.value = `${money(total, from)} (${cat.name}${fSize.value ? ', ' + fSize.value : ''}, ${fOpt.value}); deposit ${money(deposit)}, due at checkout ${money(balance, from)}`;
+  $('#balanceAmt').textContent = money(total, from);
+  fEstimate.value = `${money(total, from)} (${cat.name}${fSize.value ? ', ' + fSize.value : ''}, ${fOpt.value}); due at checkout ${money(deposit)} deposit, paid in person ${money(total, from)}`;
   estimateEl.classList.remove('bump');
   void estimateEl.offsetWidth;
   estimateEl.classList.add('bump');
