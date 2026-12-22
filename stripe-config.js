@@ -7,4 +7,4 @@
    While this is empty, the "Pay Deposit" buttons open
    payment.html, which asks customers to call or text instead.
    ========================================================= */
-window.STRIPE_DEPOSIT_LINK = '';
+window.STRIPE_DEPOSIT_LINK = 'https://buy.stripe.com/test_00w28kgwT4AH1oUeUb38401';
