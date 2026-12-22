@@ -1,0 +1,10 @@
+/* =========================================================
+   Stripe deposit link
+   Paste the $30 deposit Payment Link from the Stripe dashboard
+   (Payment Links → your link → Copy) between the quotes below.
+   It starts with https://buy.stripe.com/
+
+   While this is empty, the "Pay Deposit" buttons stay hidden
+   and the site works exactly as before.
+   ========================================================= */
+window.STRIPE_DEPOSIT_LINK = '';

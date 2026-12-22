@@ -104,6 +104,21 @@ const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const money = (n, from) => `$${n}${from ? '+' : ''}`;
 const DEPOSIT = 30; // non-refundable deposit to book
+// Stripe Payment Link for the deposit (set in stripe-config.js)
+const DEPOSIT_LINK = (window.STRIPE_DEPOSIT_LINK || '').trim();
+const depositUrl = email => {
+  if (!DEPOSIT_LINK) return '';
+  try {
+    const url = new URL(DEPOSIT_LINK);
+    if (email) url.searchParams.set('prefilled_email', email);
+    return url.toString();
+  } catch { return ''; }
+};
+if (depositUrl()) {
+  $$('.js-pay-deposit').forEach(a => { a.href = depositUrl(); });
+  const box = $('#payDepositBox');
+  if (box) box.hidden = false;
+}
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------------- Nav ---------------- */
@@ -317,6 +332,7 @@ form.addEventListener('submit', async e => {
   status.textContent = '';
 
   const data = new FormData(form);
+  const customerEmail = (data.get('email') || '').toString().trim();
   // send readable style name instead of id
   data.set('style', ALL.find(c => c.id === fStyle.value).name);
   const addons = data.getAll('addons');
@@ -332,7 +348,19 @@ form.addEventListener('submit', async e => {
     fillStyleFields();
     updateEstimate();
     status.className = 'form__status is-success';
-    status.innerHTML = '<i class="fa-solid fa-circle-check"></i> Request sent! The Manesmith will reach out to confirm your date and collect the $30 deposit.';
+    const payUrl = depositUrl(customerEmail);
+    if (payUrl) {
+      status.innerHTML = '<i class="fa-solid fa-circle-check"></i> Request sent! Pay your $30 deposit now to secure your spot. The Manesmith will reach out to confirm your date.';
+      const pay = document.createElement('a');
+      pay.className = 'btn btn--gold btn--block';
+      pay.href = payUrl;
+      pay.target = '_blank';
+      pay.rel = 'noopener';
+      pay.innerHTML = '<i class="fa-solid fa-lock"></i> Pay $30 Deposit';
+      status.appendChild(pay);
+    } else {
+      status.innerHTML = '<i class="fa-solid fa-circle-check"></i> Request sent! The Manesmith will reach out to confirm your date and collect the $30 deposit.';
+    }
   } catch (err) {
     status.className = 'form__status is-error';
     status.innerHTML = 'Something went wrong. Please call or text <a href="tel:4047162267">404-716-2267</a> to book.';

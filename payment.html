@@ -1,155 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Deposit Payment with Stripe</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pay Your Deposit | The Manesmith</title>
+  <meta name="theme-color" content="#0d0b08">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="pictures/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
   <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f7f7f7;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-    }
-
-    .payment-container {
-      background: #fff;
-      max-width: 420px;
-      width: 100%;
-      padding: 30px;
-      border-radius: 16px;
-      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
-      text-align: center;
-    }
-
-    h1 {
-      margin-bottom: 10px;
-      font-size: 26px;
-    }
-
-    .deposit {
-      font-size: 18px;
-      font-weight: 700;
-      color: #ff0f7b;
-      margin-bottom: 10px;
-    }
-
-    .notice {
-      font-size: 14px;
-      color: #555;
-      margin-bottom: 25px;
-    }
-
-    #card-element {
-      padding: 12px;
-      border: 1px solid #ccc;
-      border-radius: 10px;
-      margin-bottom: 20px;
-    }
-
-    #card-errors {
-      color: red;
-      margin-bottom: 20px;
-      min-height: 20px;
-    }
-
-    button {
-      background: linear-gradient(135deg, #f89b29, #ff0f7b);
-      padding: 14px;
-      width: 100%;
-      border-radius: 10px;
-      border: none;
-      color: #fff;
-      font-size: 16px;
-      cursor: pointer;
-      font-weight: 600;
-    }
-
-    button:disabled {
-      opacity: 0.6;
-      cursor: not-allowed;
-    }
+    body { min-height: 100vh; display: grid; place-items: center; padding: 1.5rem; background: radial-gradient(900px 600px at 50% 30%, #2a2013 0%, var(--ink) 65%); color: var(--cream); }
+    .pay { max-width: 440px; width: 100%; text-align: center; background: var(--ink-2); border: 1px solid rgba(231, 201, 141, .25); border-radius: 20px; padding: 2.6rem 2rem; }
+    .pay img { width: 72px; height: 72px; margin: 0 auto 1rem; }
+    .pay h1 { font-family: 'Cormorant Garamond', serif; font-size: 2.1rem; color: var(--gold-2); margin-bottom: .6rem; }
+    .pay p { font-weight: 300; color: rgba(246, 239, 226, .82); margin-bottom: 1.6rem; }
+    .pay small { display: block; margin-top: 1.2rem; font-size: .8rem; color: rgba(246, 239, 226, .55); }
+    .pay small a { color: var(--gold-2); }
   </style>
 </head>
 <body>
-
-  <div class="payment-container">
+  <main class="pay">
+    <img src="pictures/logo.png" alt="The Manesmith" width="72" height="72">
     <h1>Secure Your Appointment</h1>
-    <div class="deposit">$40 Non-Refundable Deposit</div>
-    <p class="notice">
-      Your appointment is not confirmed until the deposit is received.
-    </p>
+    <p id="payMsg">A $30 non-refundable deposit secures your appointment.</p>
+    <a class="btn btn--gold btn--block" id="payBtn" href="#" hidden><i class="fa-solid fa-lock"></i> Pay $30 Deposit</a>
+    <a class="btn btn--ghost btn--block" id="callBtn" href="tel:4047162267" hidden><i class="fa-solid fa-phone"></i> Call or text 404-716-2267</a>
+    <small>Payments are processed securely by Stripe. <a href="index.html">Back to the site</a></small>
+  </main>
 
-    <form id="payment-form">
-      <div id="card-element"><!-- Stripe Element will go here --></div>
-      <div id="card-errors" role="alert"></div>
-      <button id="submit">Pay $40</button>
-    </form>
-  </div>
-
-  <!-- Load Stripe.js -->
-  <script src="https://js.stripe.com/v3/"></script>
+  <script src="stripe-config.js"></script>
   <script>
-    // Replace with your own Stripe public key
-    const stripe = Stripe('pk_test_YourPublishableKeyHere');
-
-    const elements = stripe.elements();
-    const card = elements.create('card', {hidePostalCode: true});
-    card.mount('#card-element');
-
-    const form = document.getElementById('payment-form');
-    const submitButton = document.getElementById('submit');
-    const cardErrors = document.getElementById('card-errors');
-
-    card.on('change', function(event) {
-      if (event.error) {
-        cardErrors.textContent = event.error.message;
-      } else {
-        cardErrors.textContent = '';
-      }
-    });
-
-    form.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      submitButton.disabled = true;
-      cardErrors.textContent = '';
-
-      // Create PaymentIntent on your server
-      const response = await fetch('/create-payment-intent', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({amount: 4000}) // amount in cents
-      });
-
-      const paymentIntent = await response.json();
-
-      if (!paymentIntent.clientSecret) {
-        cardErrors.textContent = 'Failed to initialize payment.';
-        submitButton.disabled = false;
-        return;
-      }
-
-      const {error, paymentIntent: pi} = await stripe.confirmCardPayment(paymentIntent.clientSecret, {
-        payment_method: {
-          card: card,
-          billing_details: {
-            // You can collect more info from user here if needed
-            name: 'Customer Name'
-          }
-        }
-      });
-
-      if (error) {
-        cardErrors.textContent = error.message;
-        submitButton.disabled = false;
-      } else if (pi.status === 'succeeded') {
-        alert('Payment successful! Your appointment is confirmed.');
-        window.location.href = 'index.html';
-      }
-    });
+    const link = (window.STRIPE_DEPOSIT_LINK || '').trim();
+    if (/^https:\/\//.test(link)) {
+      const btn = document.getElementById('payBtn');
+      btn.href = link;
+      btn.hidden = false;
+      window.location.replace(link);
+    } else {
+      document.getElementById('payMsg').textContent =
+        'Online deposits are coming soon. To pay your $30 deposit now, please call or text.';
+      document.getElementById('callBtn').hidden = false;
+    }
   </script>
 </body>
 </html>
