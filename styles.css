@@ -218,7 +218,6 @@ h2 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
 .policy li i { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; background: rgba(231, 201, 141, .12); color: var(--gold-2); }
 .policy li strong { color: var(--cream); font-weight: 500; }
 [hidden] { display: none !important; }
-.form__status .btn { margin-top: .9rem; text-decoration: none; }
 .policy__contact { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid rgba(231, 201, 141, .2); font-size: .92rem; }
 .policy__contact a { color: var(--gold-2); display: inline-flex; gap: .5rem; align-items: center; }
 .policy__contact a:hover { color: #fff; }

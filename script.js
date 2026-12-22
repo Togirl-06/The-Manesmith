@@ -344,15 +344,9 @@ form.addEventListener('submit', async e => {
     fillStyleFields();
     updateEstimate();
     status.className = 'form__status is-success';
-    const payUrl = depositUrl(customerEmail);
-    status.innerHTML = '<i class="fa-solid fa-circle-check"></i> Request sent! Taking you to pay your $30 deposit to secure your spot…';
-    const pay = document.createElement('a');
-    pay.className = 'btn btn--gold btn--block';
-    pay.href = payUrl;
-    pay.innerHTML = '<i class="fa-solid fa-lock"></i> Pay $30 Deposit';
-    status.appendChild(pay);
-    // Show the success message briefly, then go to the payment page
-    setTimeout(() => { window.location.href = payUrl; }, 2500);
+    status.innerHTML = '<i class="fa-solid fa-circle-check"></i> Request sent! Taking you to the payment page…';
+    // Go straight to the deposit payment page
+    window.location.href = depositUrl(customerEmail);
   } catch (err) {
     status.className = 'form__status is-error';
     status.innerHTML = 'Something went wrong. Please call or text <a href="tel:4047162267">404-716-2267</a> to book.';
