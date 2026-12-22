@@ -17,4 +17,4 @@ Deposits are paid through a Stripe **Payment Link**, so no server or secret keys
 1. In the Stripe dashboard, create a Payment Link for a one-time $30 "Booking Deposit".
 2. Paste the link (it starts with `https://buy.stripe.com/`) into `stripe-config.js`.
 
-The "Pay Deposit" button shows in the Booking Policy box and after a booking request is sent. Until a link is set, it opens `payment.html`, which asks customers to call or text. Once it is set, the button goes straight to Stripe checkout (with the customer's email prefilled), and `payment.html` forwards there too.
+The "Pay Deposit" button shows after a booking request is sent. Until a link is set, it opens `payment.html`, which asks customers to call or text. Once it is set, the button goes straight to Stripe checkout (with the customer's email prefilled), and `payment.html` forwards there too.

@@ -115,7 +115,6 @@ const depositUrl = email => {
     return url.toString();
   } catch { return 'payment.html'; }
 };
-$$('.js-pay-deposit').forEach(a => { a.href = depositUrl(); });
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------------- Nav ---------------- */
