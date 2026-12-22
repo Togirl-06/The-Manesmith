@@ -24,8 +24,8 @@
   <main class="pay">
     <img src="pictures/logo.png" alt="The Manesmith" width="72" height="72">
     <h1>Secure Your Appointment</h1>
-    <p id="payMsg">A $30 non-refundable deposit secures your appointment.</p>
-    <a class="btn btn--gold btn--block" id="payBtn" href="#" hidden><i class="fa-solid fa-lock"></i> Pay $30 Deposit</a>
+    <p id="payMsg">A $50 non-refundable deposit secures your appointment.</p>
+    <a class="btn btn--gold btn--block" id="payBtn" href="#" hidden><i class="fa-solid fa-lock"></i> Pay $50 Deposit</a>
     <a class="btn btn--ghost btn--block" id="callBtn" href="tel:4047162267" hidden><i class="fa-solid fa-phone"></i> Call or text 404-716-2267</a>
     <small>Payments are processed securely by Stripe. <a href="index.html">Back to the site</a></small>
   </main>
@@ -40,7 +40,7 @@
       window.location.replace(link);
     } else {
       document.getElementById('payMsg').textContent =
-        'Online deposits are coming soon. To pay your $30 deposit now, please call or text.';
+        'Online deposits are coming soon. To pay your $50 deposit now, please call or text.';
       document.getElementById('callBtn').hidden = false;
     }
   </script>
