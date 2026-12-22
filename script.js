@@ -344,14 +344,15 @@ form.addEventListener('submit', async e => {
     fillStyleFields();
     updateEstimate();
     status.className = 'form__status is-success';
-    status.innerHTML = '<i class="fa-solid fa-circle-check"></i> Request sent! Pay your $30 deposit now to secure your spot. The Manesmith will reach out to confirm your date.';
+    const payUrl = depositUrl(customerEmail);
+    status.innerHTML = '<i class="fa-solid fa-circle-check"></i> Request sent! Taking you to pay your $30 deposit to secure your spot…';
     const pay = document.createElement('a');
     pay.className = 'btn btn--gold btn--block';
-    pay.href = depositUrl(customerEmail);
-    pay.target = '_blank';
-    pay.rel = 'noopener';
+    pay.href = payUrl;
     pay.innerHTML = '<i class="fa-solid fa-lock"></i> Pay $30 Deposit';
     status.appendChild(pay);
+    // Show the success message briefly, then go to the payment page
+    setTimeout(() => { window.location.href = payUrl; }, 2500);
   } catch (err) {
     status.className = 'form__status is-error';
     status.innerHTML = 'Something went wrong. Please call or text <a href="tel:4047162267">404-716-2267</a> to book.';
