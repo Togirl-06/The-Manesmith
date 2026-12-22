@@ -103,7 +103,7 @@ const ALL = [...MENU, ...EXTRAS];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const money = (n, from) => `$${n}${from ? '+' : ''}`;
-const DEPOSIT = 30; // non-refundable deposit to book
+const DEPOSIT = 50; // non-refundable deposit to book
 // Stripe Payment Link for the deposit (set in stripe-config.js).
 // Until it is set, the Pay Deposit buttons open payment.html instead.
 const DEPOSIT_LINK = (window.STRIPE_DEPOSIT_LINK || '').trim();
